@@ -1,2 +1,3 @@
-# blog.io
-my blog
+# chihqiang.github.io
+
+Personal blog website
